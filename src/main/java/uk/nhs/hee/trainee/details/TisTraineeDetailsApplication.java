@@ -21,12 +21,16 @@
 
 package uk.nhs.hee.trainee.details;
 
-import io.mongock.runner.springboot.EnableMongock;
+import io.flamingock.api.annotations.EnableFlamingock;
+import io.flamingock.support.mongock.annotations.MongockSupport;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 
-@EnableMongock
+@EnableFlamingock
+@MongockSupport(
+    targetSystem = "mongo-main",
+    emptyOriginAllowed = "${mongock.empty-origin-allowed:false}")
 @SpringBootApplication
 @ConfigurationPropertiesScan
 public class TisTraineeDetailsApplication {

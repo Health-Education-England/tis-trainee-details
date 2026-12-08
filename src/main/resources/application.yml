@@ -92,9 +92,6 @@ application:
     programme-confirmation: v1.0.0
   timezone: Europe/London
 
-mongock:
-  migration-scan-package: uk.nhs.hee.trainee.details.migration
-
 service:
   reference:
     host: ${TRAINEE_REFERENCE_HOST:localhost}
