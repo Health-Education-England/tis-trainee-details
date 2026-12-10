@@ -14,7 +14,7 @@ application:
       person-owner-update: dummy
       profile-move: dummy
 
-mongock:
+flamingock:
   enabled: false
 
 spring:

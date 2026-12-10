@@ -23,6 +23,8 @@ local:
   sns-prefix: arn:aws:sns:${local.region}:${local.account-id}
   sqs-prefix: ${spring.cloud.aws.endpoint}/${local.account-id}
 
+mongock:
+  empty-origin-allowed: true
 
 spring:
   cloud:
