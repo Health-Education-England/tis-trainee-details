@@ -104,7 +104,7 @@ testing {
       }
     }
 
-    val test by getting(JvmTestSuite::class) {
+    val test = getByName<JvmTestSuite>("test") {
       dependencies {
         annotationProcessor(libs.mapstruct.processor)
       }
@@ -130,7 +130,7 @@ testing {
     }
 
     // Include implementation dependencies.
-    val integrationTestImplementation by configurations.getting {
+    configurations.getByName("integrationTestImplementation") {
       extendsFrom(configurations.implementation.get())
     }
   }
